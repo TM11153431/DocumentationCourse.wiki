@@ -1,6 +1,6 @@
 # TOC
 
-1. [Head 1](heading-1) 
+1. [Head 1](#Heading-1) 
 
 
 
