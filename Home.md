@@ -14,3 +14,7 @@ Text
 
 
 Welcome to the DocumentationCourse wiki!
+
+
+
+[Mail](mailto:test@gmail.com)
