@@ -6,6 +6,10 @@ Text
 | Header      | Title       | Here's this   |
 | Paragraph   | Text        | And more      |
 
+![sad BERT from Sesame Street](sadBERT.png "Sad BERT")
+
+
+
 
 ## Heading 2
 
